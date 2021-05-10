@@ -26,4 +26,4 @@ class wicced():
         self.format = 'outputFormat={}'.format(data_format)
         self.query_start = 'CQL_FILTER='
         self.maxFeatures = 'maxFeatures={}'.format(max)
-#         print(self.maxFeatures)
+*         print(self.maxFeatures)
