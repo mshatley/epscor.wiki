@@ -7,7 +7,9 @@ Goals for this documentations
 ***
 
 1. [Test Page Link](https://github.com/mshatley/epscor/wiki/Test-page)
-2. [Date Page Link](https://github.com/mshatley/epscor/wiki/Date)
-3. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
+2. [Class/Constructor Page Link](https://github.com/mshatley/epscor/wiki/Class-Constructor)
+3. [Date Page Link](https://github.com/mshatley/epscor/wiki/Date)
 4. [Data Type Page Link](https://github.com/mshatley/epscor/wiki/Date-Type)
-5. [Class/Constructor Page Link](https://github.com/mshatley/epscor/wiki/Class-Constructor)
+5. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
+
+
