@@ -1,4 +1,4 @@
-### ## Welcome to the EPSCOR geoserver data type section of the wiki
+### Welcome to the EPSCOR geoserver data type section of the wiki
 
     ## addDataType
     ## set the data type for retreival
