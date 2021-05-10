@@ -6,11 +6,11 @@ Goals for this documentation
 
 ***
 
-import time
-import geopandas as gpd
-import urllib
-import datetime as dt
-import pandas as pd
+* import time
+* import geopandas as gpd
+* import urllib
+* import datetime as dt
+* import pandas as pd
 
 class wicced():
     #constructor
@@ -25,5 +25,5 @@ class wicced():
         self.feature_name = 'typeName=' + self.workspace + ':' + data_source
         self.format = 'outputFormat={}'.format(data_format)
         self.query_start = 'CQL_FILTER='
-        self.maxFeatures = 'maxFeatures={}'.format(max)
+       self.maxFeatures = 'maxFeatures={}'.format(max)
 *         print(self.maxFeatures)
