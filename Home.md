@@ -9,3 +9,4 @@ Goals for this documentations
 1. [Test Page Link](https://github.com/mshatley/epscor/wiki/Test-page)
 2. [Date Page Link](https://github.com/mshatley/epscor/wiki/Date)
 3. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
+4. [Data Type Page Link](https://github.com/mshatley/epscor/wiki/Date-Type)
