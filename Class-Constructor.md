@@ -1,4 +1,4 @@
-### ## Welcome to the EPSCOR geoServer Class/Constructor section of the wiki
+### ## Welcome to the EPSCoR geoServer Class/Constructor section of the wiki
 
 Goals for this documentation
 * Show how everything starts and connects
