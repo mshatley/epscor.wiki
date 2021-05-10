@@ -7,3 +7,4 @@ Goals for this documentations
 ***
 
 1. [Test Page Link](https://github.com/mshatley/epscor/wiki/Test-page)
+2. [Date Page Link](https://github.com/mshatley/epscor/wiki/Date)
