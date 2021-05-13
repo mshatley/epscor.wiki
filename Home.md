@@ -7,7 +7,7 @@ Goals for this documentations
 ***
 
 1. [Class/Constructor Page Link](https://github.com/mshatley/epscor/wiki/Class-Constructor)
-2. [Date Page Link](https://github.com/mshatley/epscor/wiki/Date)
+2. [addDate Page Link](https://github.com/mshatley/epscor/wiki/addDate)
 3. [Data Type Page Link](https://github.com/mshatley/epscor/wiki/Date-Type)
 4. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
 
