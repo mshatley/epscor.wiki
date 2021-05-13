@@ -8,7 +8,7 @@ Goals for this documentation
      ### params:
         * ul_lon - a number representing the Upper-Left longitude
         * ul_lat - a number representing the Upper-Left latitude
-        * lr_lon - a number representing the Lower-Right longitudece, but then now t
+        * lr_lon - a number representing the Lower-Right longitude
         * lr_lat - a number representing the Lower-Right latitude
 
 ```
