@@ -1,4 +1,9 @@
 ### Welcome to the EPSCOR geoServer date section of the wiki for finding dates how exactly to input them.
+
+infer_datetime_format : boolean, default False
+
+If True and parse_dates is enabled, pandas will attempt to infer the format of the datetime strings in the columns, and if it can be inferred, switch to a faster method of parsing them. In some cases this can increase the parsing speed by 5-10x.
+
 ```
 self.date = pd.to_datetime(date, infer_datetime_format = True)
 ```
