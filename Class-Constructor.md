@@ -5,7 +5,7 @@ Goals for this documentation
 * Show what imports are required to have the program run.
 
 ***
-
+```
 * import time
 * import geopandas as gpd
 * import urllib
@@ -27,3 +27,4 @@ class wicced():
         self.query_start = 'CQL_FILTER='
        self.maxFeatures = 'maxFeatures={}'.format(max)
 *         print(self.maxFeatures)
+```
