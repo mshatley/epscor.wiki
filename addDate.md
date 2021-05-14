@@ -1,18 +1,23 @@
 ### Welcome to the EPSCOR geoServer date section of the wiki for finding dates how exactly to input them.
 
-infer_datetime_format : boolean, default False
+Goals for this documentation
+* How to add a date to a query
 
-If True and parse_dates is enabled, pandas will attempt to infer the format of the datetime strings in the columns, and if it can be inferred, switch to a faster method of parsing them. In some cases this can increase the parsing speed by 5-10x.
+ * infer_datetime_format : boolean, default False
 
-```
-self.date = pd.to_datetime(date, infer_datetime_format = True)
-```
+### If True and parse_dates is enabled, 
+* pandas will attempt to infer the format of the datetime strings in the columns, and if it can be inferred, switch to a faster method of parsing them. In some cases this can increase the parsing speed by 5-10x.
+
 
 Uses Pandas for inputting dates in
 Pandas will attempt to infer the format of the datetime strings in the column
 Able to take in multiple ways of writing down the date
 
 ***
+
+```
+self.date = pd.to_datetime(date, infer_datetime_format = True)
+```
 
 Different formats you can write to add a date to a query to send to the geoServer.
 
@@ -28,10 +33,8 @@ my_api.addDate('11:30 am 2-15-2021')
 ```
 
 
-## To view the date stored by the API object:
+### To view the date stored by the API object:
 
 ```
 my_api.date
 ```
-
-
