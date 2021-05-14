@@ -6,13 +6,13 @@ Goals for this documentations
 
 ***
 
-1. [Class/Constructor Page Link](https://github.com/mshatley/epscor/wiki/Class-Constructor)
-2. [addDate Page Link](https://github.com/mshatley/epscor/wiki/addDate)
-3. [Data Type Page Link](https://github.com/mshatley/epscor/wiki/Date-Type)
-4. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
-5. [addDateRange Page Link](https://github.com/mshatley/epscor/wiki/addDateRange)
-6. [changeFormat Page Link](https://github.com/mshatley/epscor/wiki/changeFormat)
-7. buildURL
+1. [Class/Constructor](https://github.com/mshatley/epscor/wiki/Class-Constructor)
+2. [addDate](https://github.com/mshatley/epscor/wiki/addDate)
+3. [Data Type(https://github.com/mshatley/epscor/wiki/Date-Type)
+4. [Bounding Box](https://github.com/mshatley/epscor/wiki/Bounding-Box)
+5. [addDateRange](https://github.com/mshatley/epscor/wiki/addDateRange)
+6. [changeFormat](https://github.com/mshatley/epscor/wiki/changeFormat)
+7. [buildURL](https://github.com/mshatley/epscor/wiki/buildURL)
 8. get_full_query_by_month
 9. seperate_by_location
 
