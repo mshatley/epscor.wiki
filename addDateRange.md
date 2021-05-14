@@ -1,4 +1,4 @@
-### Welcome to the EPSCoR geoServer AddDateRange section of the wiki
+### Welcome to the EPSCoR geoServer addDateRange section of the wiki
 
 Goals for this documentation
 * Be able to find data between a start date and an end date
@@ -11,7 +11,8 @@ Goals for this documentation
      * Date range : find the dates in any range
      * Provides time for buildURL
      * Values taken are strings
-
+```
     def addDateRange(self, start, end):
         self.start = dt.datetime.strptime(start, '%Y-%m-%d %H:%M')
         self.end = dt.datetime.strptime(end, '%Y-%m-%d %H:%M')
+```
