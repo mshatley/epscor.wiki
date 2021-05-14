@@ -8,7 +8,7 @@ Goals for this documentations
 
 1. [Class/Constructor](https://github.com/mshatley/epscor/wiki/Class-Constructor)
 2. [addDate](https://github.com/mshatley/epscor/wiki/addDate)
-3. [Data Type(https://github.com/mshatley/epscor/wiki/Date-Type)
+3. [Data Type](https://github.com/mshatley/epscor/wiki/Date-Type)
 4. [Bounding Box](https://github.com/mshatley/epscor/wiki/Bounding-Box)
 5. [addDateRange](https://github.com/mshatley/epscor/wiki/addDateRange)
 6. [changeFormat](https://github.com/mshatley/epscor/wiki/changeFormat)
