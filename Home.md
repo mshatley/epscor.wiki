@@ -11,7 +11,7 @@ Goals for this documentations
 3. [Data Type Page Link](https://github.com/mshatley/epscor/wiki/Date-Type)
 4. [Bounding Box Page Link](https://github.com/mshatley/epscor/wiki/Bounding-Box)
 5. [addDateRange Page Link](https://github.com/mshatley/epscor/wiki/addDateRange)
-6. changeFormat
+6. [changeFormat Page Link](https://github.com/mshatley/epscor/wiki/changeFormat)
 7. buildURL
 8. get_full_query_by_month
 9. seperate_by_location
