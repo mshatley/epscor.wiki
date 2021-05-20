@@ -23,14 +23,6 @@ Max is how much data you want in a data frame/table of data.
 Next up is trying to add a date/pull up a particular date. These different date formats are
 formats that are accepted and can print
 
-```
-my_api.addDate('3:34 am February 1, 1970')
-my_api.addDate('February 1, 1970 3:34 am ')
-my_api.addDate('2012-6-6 12:30')
-my_api.addDate('1970 January 1, 3:34 am ')
-my_api.addDate('1970 1, January 3:34 am ')
-my_api.addDate('11:30 am 2-15-2021')
-```
 
 ***
 For example, if you use put in a new code block
