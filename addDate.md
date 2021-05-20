@@ -15,9 +15,6 @@ Able to take in multiple ways of writing down the date
 
 ***
 
-```
-self.date = pd.to_datetime(date, infer_datetime_format = True)
-```
 
 Different formats you can write to add a date to a query to send to the geoServer.
 
