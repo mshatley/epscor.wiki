@@ -16,5 +16,5 @@ Goals for this documentations
 8. [get_full_query_by_month](https://github.com/mshatley/epscor/wiki/get_full_query_by_month)
 9. [seperate_by_location](https://github.com/mshatley/epscor/wiki/seperate_by_location)
 10. [Getting_Started_First_Steps](https://github.com/mshatley/epscor/wiki/Getting_Started_First_Steps)
-
+11. [Getting Started](https://github.com/mshatley/epscor/wiki/Getting-Started)
 
