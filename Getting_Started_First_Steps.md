@@ -7,8 +7,6 @@ Goals for this documentation
 
 ***
 
-Very next code block
-
 ```
 my_api = wicced(data_source = 'cema', max = 100)
 print(my_api)
