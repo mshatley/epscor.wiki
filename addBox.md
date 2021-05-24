@@ -23,3 +23,14 @@ def addBox(self, ul_lon, ul_lat, lr_lon, lr_lat):
         self.lr_lon = lr_lon
         self.lr_lat = lr_lat
 ```
+
+How to actually put the addBox in is put in the coordinates for
+upper left longitude, upper left lattitude, lower right longitude
+and lower right latitude and and these coordinates in the addBox will
+map out an area.
+```
+red_clay_upper_left = (39.868145, -75.701470)
+red_clay_lower_right = (39.706995, -75.607677)
+
+api.addBox(red_clay_upper_left[1], red_clay_upper_left[0], red_clay_lower_right[1], red_clay_lower_right[0])
+```
