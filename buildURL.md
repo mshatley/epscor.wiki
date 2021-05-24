@@ -36,3 +36,10 @@ Goals for this documentation
         else:
             return (full_url + "&" + query_string)
 ```
+With the constructor/class and the buildUrl in place, one can call
+for the Url by writing in a cell block
+```
+my_api.buildUrl()
+```
+
+It will pull up a link that the user can use to view the dataset.
