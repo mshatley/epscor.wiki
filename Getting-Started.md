@@ -117,20 +117,43 @@ my_api.addDataType('a_data_type')
 They can also use different date formats to pull up a particular date
 using
 
-     ## ('3:34 am February 1, 1970')
-     ## ('February 1, 1970 3:34 am ')
-     ## ('2012-6-6 12:30')
-     ## ('1970 January 1, 3:34 am ')
-     ## ('1970 1, January 3:34 am ')
-     ## ('11:30 am 2-15-2021')
+* 3:34 am February 1, 1970
+* February 1, 1970 3:34 am
+* 2012-6-6 12:30
+* 1970 January 1, 3:34 am
+* 1970 1, January 3:34 am
+* 11:30 am 2-15-2021
 
 ```
-my_api.addDate('')
+my_api.addDate('the_date_format')
 ```
 
-('3:34 am February 1, 1970')
-('February 1, 1970 3:34 am ')
-('2012-6-6 12:30')
-('1970 January 1, 3:34 am ')
-('1970 1, January 3:34 am ')
-('11:30 am 2-15-2021')
+The user can also use date range to get the information in between two dates
+using
+```
+api.addDateRange('2011-02-01 00:00', '2011-07-15 00:00')
+url = api.buildUrl()
+df = gpd.read_file(url)
+```
+
+When the user calls df, they will a table read using geopandas that 
+gets the informationbetween the two dates selected in date range and 
+if they call url, a url will be an output that will send the user to 
+another page where the data can be read.
+
+The user can also test what format is being used by using
+
+```
+my_api.format
+```
+This will output the format which should either be application/json or csv
+and the user can change the format by writing
+
+```
+my_api.changeFormat('application/json')
+```
+For application/json files or
+```
+my_api.changeFormat('csv')
+```
+for csv files
