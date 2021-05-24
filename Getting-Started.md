@@ -103,3 +103,19 @@ There is a way to open up the data to be read
 a_variable = gpd.read_file(my_api.buildUrl())
 ```
 This can be called upon to finally pull up that data.
+
+The user can find out the data types by writing
+```
+df = gpd.read_file(my_api.buildUrl())
+df['type'].unique()
+```
+
+The user can call a particular data type to view/add
+```
+my_api.addDataType('a_data_type')
+```
+They can also use different date formats to pull up a particular date
+using
+```
+my_api.addDate('')
+```
