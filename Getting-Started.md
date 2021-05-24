@@ -116,6 +116,21 @@ my_api.addDataType('a_data_type')
 ```
 They can also use different date formats to pull up a particular date
 using
+
+     ## ('3:34 am February 1, 1970')
+     ## ('February 1, 1970 3:34 am ')
+     ## ('2012-6-6 12:30')
+     ## ('1970 January 1, 3:34 am ')
+     ## ('1970 1, January 3:34 am ')
+     ## ('11:30 am 2-15-2021')
+
 ```
 my_api.addDate('')
 ```
+
+('3:34 am February 1, 1970')
+('February 1, 1970 3:34 am ')
+('2012-6-6 12:30')
+('1970 January 1, 3:34 am ')
+('1970 1, January 3:34 am ')
+('11:30 am 2-15-2021')
