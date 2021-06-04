@@ -28,24 +28,8 @@ They can use the following
 gpd.read_file(my_api.buildUrl())
 ```
 
-It will pull up a table full of data and
-there will be a lot of data types.
-To see how many data types there are in the dataset
-and that is with
+And the informatation will be read out in a dataframe.
 
-```
-df = gpd.read_file(my_api.buildUrl())
-df['type'].unique()
-```
-
-There is a method to look at a particular
-data type and when the user has that type name,
-it can be written as 
-
-```
-my_api.addDataType('the_data_type')
-```
-
-And the informtion of that particular data type will show.
+The user can use addDataType and pull up one particular data type.
 
 ![addDataType](https://user-images.githubusercontent.com/58920927/120833981-6cd60700-c530-11eb-9cf9-1499d3d1ad28.PNG)
