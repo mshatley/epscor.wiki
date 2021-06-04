@@ -88,7 +88,7 @@ the date formats you can find in the addDate documentation page.
 There is a way to open up the data to be read
 
 ```
-a_variable = gpd.read_file(my_api.buildUrl())
+data_frame = gpd.read_file(my_api.buildUrl())
 ```
 This can be called upon to finally pull up that data.
 
@@ -124,8 +124,8 @@ url = api.buildUrl()
 df = gpd.read_file(url)
 ```
 
-When the user calls df, they will a table read using geopandas that 
-gets the informationbetween the two dates selected in date range and 
+When the user calls for the file to be read, an output table using geopandas that 
+gets the information between the two dates selected in date range and 
 if they call url, a url will be an output that will send the user to 
 another page where the data can be read.
 
