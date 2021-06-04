@@ -17,3 +17,5 @@ my_api.buildUrl()
 ```
 
 It will pull up a link that the user can use to view the dataset.
+
+![buildURL](https://user-images.githubusercontent.com/58920927/120802299-499b5f80-c510-11eb-8cfe-e6b9a9b371cf.PNG)
