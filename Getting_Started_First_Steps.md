@@ -12,9 +12,8 @@ my_api = wicced(data_source = 'cema', max = 100)
 print(my_api)
 ```
 
-This block of code above will set a variable which is my_api equal to the name of the class/constructor
-which is wicced and grab the datasource which is 'cema' (this can also be usgs or ncep depending on the
-data source that is wanted.
+Sets a variable which is my_api equal to the name of the class/constructor
+which is wicced and grab the datasource
 Max is how much data you want in a data frame/table of data.
 
 ***
@@ -23,15 +22,10 @@ formats that are accepted and can print
 
 
 ***
-For example, if you use put in a new code block
 
 ```
 my_api.addDate('2012-6-6 12:30')
 ```
-
-That date will be stored and can be printed when it is called.
-
-In a brand new code block, put in
 
 ```
 my_api.date
