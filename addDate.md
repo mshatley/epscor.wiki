@@ -46,3 +46,5 @@ my_api.date
 ```
 
 Any of these dates put in and run will output a timestamp with the date chosen.
+
+![date](https://user-images.githubusercontent.com/58920927/120835410-4b761a80-c532-11eb-9e60-fdc2cbb941aa.PNG)
