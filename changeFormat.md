@@ -6,13 +6,6 @@ Goals for this documentation
  * changeFormat
     ### params:
       * format - a string containing the desired format
-      * valid options: csv, application/json
-      * changeFormat: Changes to the kind of file requested
-      * csv or application/json
-```
-    def changeFormat(self, format):
-        self.format = "outputFormat=" + format
-```
 
 A user can check what format they are currently on by writing
 
@@ -32,9 +25,5 @@ my_api.changeFormat('application/json')
 ```
 
 When a user calls upon the buildUrl function by writing
-
-```
-my_api.buildUrl()
-```
 
 A user can see in the Url that the outputFormat is whatever format they decided on choosing
