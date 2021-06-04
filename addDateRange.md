@@ -24,3 +24,4 @@ df = gpd.read_file(url)
 For api.buildUrl(), call url or the variable used in a new cell block to pull it up
 to read the data in a table using geopandas, call df or whatever variable used in a new cell block
 
+![addDateRange](https://user-images.githubusercontent.com/58920927/120807913-79e5fc80-c516-11eb-8864-dd3f91f665e7.PNG)
