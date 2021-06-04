@@ -47,3 +47,5 @@ my_api.addDataType('the_data_type')
 ```
 
 And the informtion of that particular data type will show.
+
+![addDataType](https://user-images.githubusercontent.com/58920927/120833981-6cd60700-c530-11eb-9cf9-1499d3d1ad28.PNG)
