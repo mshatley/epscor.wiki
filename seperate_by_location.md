@@ -8,3 +8,15 @@
     * dataset    : output of get_full_query_by_month for a single feature
     * prefix     : string to idenify the feature 
 ]
+
+```
+red_clay_upper_left = (39.868145, -75.701470)
+red_clay_lower_right = (39.706995, -75.607677)
+
+new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
+```
+
+The variable new_dataset will get the full query by month starting at January 1st, 2011 going towards December 31st 2011
+
+![image](https://user-images.githubusercontent.com/58920927/120802891-f37aec00-c510-11eb-8252-15b44e59383c.png)
+
