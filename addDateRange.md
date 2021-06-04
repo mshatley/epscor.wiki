@@ -6,16 +6,10 @@ Goals for this documentation
   addDateRange
     * sets a specific date range for retrieval
     ### params:
-     * start - a string of the format YYYY-mm-dd HH:MM for the starting time
-     * end - a string of the format YYYY-mm-dd HH:MM for the ending time
+     * start - a string that can take arbitrary format
+     * end - a string that can take arbitrary format
      * Date range : find the dates in any range
-     * Provides time for buildURL
-     * Values taken are strings
-```
-    def addDateRange(self, start, end):
-        self.start = dt.datetime.strptime(start, '%Y-%m-%d %H:%M')
-        self.end = dt.datetime.strptime(end, '%Y-%m-%d %H:%M')
-```
+     * Function only takes 2 params.
 
 To make addDateRange work, add whatever date range that is prefererred
 Then to be able to access the url where the range is stored and to be
