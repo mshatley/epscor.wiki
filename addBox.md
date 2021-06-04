@@ -23,6 +23,4 @@ red_clay_lower_right = (39.706995, -75.607677)
 api.addBox(red_clay_upper_left[1], red_clay_upper_left[0], red_clay_lower_right[1], red_clay_lower_right[0])
 ```
 
-(0 will call the first value, 1 calls the second value
-
 ![addDateRange](https://user-images.githubusercontent.com/58920927/120807913-79e5fc80-c516-11eb-8864-dd3f91f665e7.PNG)
