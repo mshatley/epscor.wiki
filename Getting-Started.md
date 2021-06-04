@@ -43,38 +43,28 @@ class wicced():
         self.feature_name = 'typeName=' + self.workspace + ':' + data_source
         self.format = 'outputFormat={}'.format(data_format)
         self.query_start = 'CQL_FILTER='
-        self.maxFeatures = 'maxFeatures={}'.format(max)
-```
+        self.maxFeatures = 'maxFeatures={}'.format(max
 
-Next, you want the documentation for addDate, addDateRange, addDataType, addBox, changeFormat, buildUrl, etc... to put everything together
-
-```
  def addDate(self, date):
         ## date : string with format %Y-%m-%d %H:%M
         ## provides time for buildUrl
 #         self.date = dt.datetime.strptime(date, '%Y-%m-%d %H:%M')
         
         self.date = pd.to_datetime(date, infer_datetime_format = True)
-```
 
-```
 def addDateRange(self, start, end):
         ## date range : find the dates in any range
         ## provides time for buildURL
         ## Values taken are strings
         self.start = dt.datetime.strptime(start, '%Y-%m-%d %H:%M')
         self.end = dt.datetime.strptime(end, '%Y-%m-%d %H:%M')
-```
 
-```
  def addDataType(self, type):
         #data type: be able to get specific
         #type of data out of a list.
         ##Values taken are strings
         self.data_type = type
-```
 
-```
     def addBox(self, ul_lon, ul_lat, lr_lon, lr_lat):
         ##addBox: add coordinates to map out
         ##an area. ul_lon and ul_lat is upper
@@ -85,9 +75,7 @@ def addDateRange(self, start, end):
         self.ul_lat = ul_lat
         self.lr_lon = lr_lon
         self.lr_lat = lr_lat
-```
 
-With these in place, you can put into a new cell block
 
 ```
 my_api = wicced(data_source = 'cema', max = 10)
