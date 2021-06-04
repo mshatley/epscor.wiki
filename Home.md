@@ -5,7 +5,7 @@ Goals for this documentations
 
 ***
 1. [Getting_Started_First_Steps](https://github.com/mshatley/epscor/wiki/Getting_Started_First_Steps)
-2. [Getting Started (might cut)](https://github.com/mshatley/epscor/wiki/Getting-Started-(might cut)
+2. [Getting Started (might cut)](https://github.com/mshatley/epscor/wiki/Getting-Started-(might-cut)
 3. [addDate](https://github.com/mshatley/epscor/wiki/addDate)
 4. [Data Type](https://github.com/mshatley/epscor/wiki/Date-Type)
 5. [get_full_query_by_month](https://github.com/mshatley/epscor/wiki/get_full_query_by_month)
