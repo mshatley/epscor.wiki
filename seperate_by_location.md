@@ -6,7 +6,7 @@
     * and separated by unique GPS location into features
     ### params
     * dataset    : output of get_full_query_by_month for a single feature
-    * prefix     : string to idenify the feature 
+    * prefix     : string to identify the feature 
 ]
 
 ```
@@ -17,6 +17,8 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 ```
 
 The variable new_dataset will get the full query by month starting at January 1st, 2011 going towards December 31st 2011
+
+Then call upon seperate_by_location and the dataset and a string to identify a feature
 
 ![image](https://user-images.githubusercontent.com/58920927/120802891-f37aec00-c510-11eb-8252-15b44e59383c.png)
 
