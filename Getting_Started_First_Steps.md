@@ -72,5 +72,5 @@ Finally, to pull out the data from the URL onto an output, add on a new code blo
 gpd.read_file(my_api.buildUrl())
 ```
 
-This block of code will use geopandas to read the file and depending on what number you had for max when you first made my_api
+This will use geopandas to read the file and depending on what number you had for max when you first made my_api
 will put that many onto the data frame whether it is 5 or 10 or 100.
