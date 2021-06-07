@@ -87,4 +87,26 @@ gpd.read_file(my_api.buildUrl())
 This will use geopandas to read the file and depending on what number you had for max when you first made my_api
 will put that many onto the data frame whether it is 5 or 10 or 100.
 
-addDataType can be used to view a particular datatype
+addDataType can be used to view information on a particular data type
+
+![addDataType](https://user-images.githubusercontent.com/58920927/121019944-e3137d00-c76d-11eb-8978-430618db9208.PNG)
+
+Versions of the data can be viewed in either csv or json format
+
+![csv json](https://user-images.githubusercontent.com/58920927/121020195-240b9180-c76e-11eb-8cdd-42fbce966ca3.PNG)
+
+![data](https://user-images.githubusercontent.com/58920927/121020279-371e6180-c76e-11eb-97ac-14b8e30a8d8f.PNG)
+
+![cema_json](https://user-images.githubusercontent.com/58920927/121020388-561cf380-c76e-11eb-9727-e919065c292a.PNG)
+
+![cemacsv](https://user-images.githubusercontent.com/58920927/121020449-5f0dc500-c76e-11eb-8a5c-af4ce5854003.PNG)
+
+Someone can also view the data of a data source on a certain month by using the get_full_query_by_month
+
+![image](https://user-images.githubusercontent.com/58920927/121020752-ab590500-c76e-11eb-8836-289692a4310e.png)
+
+Finally, with this in place, the seperate_by_location can be used to get an even more prepared_dataset
+which can be used for machine learning later on.
+
+![image](https://user-images.githubusercontent.com/58920927/121021087-01c64380-c76f-11eb-9cfb-b86731900a47.png)
+
