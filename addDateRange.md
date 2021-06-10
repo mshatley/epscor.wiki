@@ -23,6 +23,10 @@ url = api.buildUrl()
 df = gpd.read_file(url)
 ```
 
+```
+df
+```
+
 For api.buildUrl(), call url or the variable used in a new cell block to pull it up
 to read the data in a table using geopandas, call df or whatever variable used in a new cell block.
 
