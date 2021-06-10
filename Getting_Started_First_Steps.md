@@ -7,10 +7,41 @@ Goals for this documentation
 
 ***
 
+Be sure that right packages are installed (pandas and geopandas)
+
+To install geopandas the user must run
+
+```
+!pip install geopandas
+```
+
+To install pandas the user must run
+
+```
+!pip install pandas
+```
+
+Once the packages are installed, run in a new cell block
+
+```
+import time
+import geopandas as gpd
+import urllib
+import datetime as dt
+import pandas as pd
+```
+
+![imports](https://user-images.githubusercontent.com/58920927/121525609-8b238300-c9c6-11eb-8c93-f966b6f6014c.PNG)
+
+
+These different imports are needed for the code to run properly
+
 ```
 my_api = wicced(data_source = 'cema', max = 100)
-print(my_api)
 ```
+
+![my_api](https://user-images.githubusercontent.com/58920927/121525739-b5754080-c9c6-11eb-8edd-f988c70a8e5c.PNG)
+
 
 Sets a variable which is my_api equal to the name of the class/constructor
 which is wicced and grab the datasource
