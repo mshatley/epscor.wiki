@@ -48,5 +48,5 @@ url = my_api.buildUrl()
 url
 ```
 
-![csv](https://user-images.githubusercontent.com/58920927/121527248-33861700-c9c8-11eb-8392-b3d5e95fe97c.PNG)
+![csv](https://user-images.githubusercontent.com/58920927/121527975-025a1680-c9c9-11eb-9d24-c49dcebff5e2.PNG)
 
