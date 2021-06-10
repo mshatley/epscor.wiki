@@ -31,5 +31,12 @@ gpd.read_file(my_api.buildUrl())
 And the informatation will be read out in a dataframe.
 
 The user can use addDataType and pull up one particular data type.
+```
+my_api = wicced(data_source = 'cema', max = 10)
+my_api.addDataType('Wind Direction')
+```
+```
+gpd.read_file(my_api.buildUrl())
+```
 
 ![addDataType](https://user-images.githubusercontent.com/58920927/120833981-6cd60700-c530-11eb-9cf9-1499d3d1ad28.PNG)
