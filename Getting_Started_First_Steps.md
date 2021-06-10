@@ -24,13 +24,17 @@ formats that are accepted and can print
 ***
 
 ```
-my_api.addDate('2012-6-6 12:30')
+my_api.addDate('11:30 am 2-15-2021')
 ```
 
 ```
 my_api.date
 ```
-The output will come out as Timestamp('2012-06-06 12:30:00')
+The output will come out as Timestamp('2021-02-15 11:30:00')
+
+![date](https://user-images.githubusercontent.com/58920927/121517548-827a7f00-c9bd-11eb-9654-7ea02753bbbb.PNG)
+
+
 
 If you decide instead of that date, you wanted to add
 
@@ -40,8 +44,7 @@ my_api.addDate('1970 January 1, 3:34 am ')
 
 Then the output will be Timestamp('1970-01-01 03:34:00')
 
-![apiDate](https://user-images.githubusercontent.com/58920927/120897943-b5f08e80-c5f6-11eb-951d-68d406ecf5fc.PNG)
-
+![date](https://user-images.githubusercontent.com/58920927/121517822-c79eb100-c9bd-11eb-98b8-8e3846662ea2.PNG)
 
 ***
 Next up is the server_url. If the user wants to get a url that is linked to the code/data, input into a new code block
@@ -81,6 +84,8 @@ The output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver//cit
 Finally, to pull out the data from the URL onto an output, add on a new code block
 
 ```
+my_api = wicced(data_source = 'cema', max = 10)
+my_api.addDataType('Wind Direction')
 gpd.read_file(my_api.buildUrl())
 ```
 
@@ -89,9 +94,16 @@ will put that many onto the data frame whether it is 5 or 10 or 100.
 
 addDataType can be used to view information on a particular data type
 
-![addDataType](https://user-images.githubusercontent.com/58920927/121019944-e3137d00-c76d-11eb-8978-430618db9208.PNG)
+![readfile](https://user-images.githubusercontent.com/58920927/121518323-5ad7e680-c9be-11eb-942a-050f7857fcac.PNG)
 
 Versions of the data can be viewed in either csv or json format
+
+```
+prepared_dataset.to_csv('cema_data.csv')
+```
+```
+prepared_dataset.to_csv('cema_data.json')
+```
 
 ![csv json](https://user-images.githubusercontent.com/58920927/121020195-240b9180-c76e-11eb-8cdd-42fbce966ca3.PNG)
 
@@ -102,11 +114,23 @@ Versions of the data can be viewed in either csv or json format
 ![cemacsv](https://user-images.githubusercontent.com/58920927/121020449-5f0dc500-c76e-11eb-8a5c-af4ce5854003.PNG)
 
 Someone can also view the data of a data source on a certain month by using the get_full_query_by_month
+```
+red_clay_upper_left = (39.868145, -75.701470)
+red_clay_lower_right = (39.706995, -75.607677)
+
+new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
+```
 
 ![image](https://user-images.githubusercontent.com/58920927/121020752-ab590500-c76e-11eb-8836-289692a4310e.png)
 
 Finally, with this in place, the seperate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
+```
+prepared_dataset = seperate_by_location(new_dataset, 'prep')
+```
+```
+prepared_dataset
+```
 
 ![image](https://user-images.githubusercontent.com/58920927/121021087-01c64380-c76f-11eb-9cfb-b86731900a47.png)
 
