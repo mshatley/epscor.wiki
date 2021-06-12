@@ -1,5 +1,12 @@
 ### Welcome to the getting started section of the EPSCoR geoServer wiki
 
+Project WiCCED is a large NSF funded project that deals
+with assessing threats and developing solutions to
+mitigate human, agricultural, and natural pressures 
+threatening water security in Delaware's  changing 
+coastal environment. This documentation sis technical 
+assistance to researchers and helping them get connected to data.
+
 Goals for this documentation
 * Make it easier for user to understand how everything works.
 * Show how to put together the code to print out specific outputs.
