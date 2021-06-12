@@ -31,17 +31,12 @@ import datetime as dt
 import pandas as pd
 ```
 
-![imports](https://user-images.githubusercontent.com/58920927/121525609-8b238300-c9c6-11eb-8c93-f966b6f6014c.PNG)
-
 
 These different imports are needed for the code to run properly
 
 ```
 my_api = wicced(data_source = 'cema', max = 100)
 ```
-
-![my_api](https://user-images.githubusercontent.com/58920927/121525739-b5754080-c9c6-11eb-8edd-f988c70a8e5c.PNG)
-
 
 Sets a variable which is my_api equal to the name of the class/constructor
 which is wicced and grab the datasource
@@ -125,7 +120,7 @@ will put that many onto the data frame whether it is 5 or 10 or 100.
 
 addDataType can be used to view information on a particular data type
 
-![readfile](https://user-images.githubusercontent.com/58920927/121518323-5ad7e680-c9be-11eb-942a-050f7857fcac.PNG)
+![output](https://user-images.githubusercontent.com/58920927/121788140-ddb49900-cb98-11eb-9cf9-8f709838e235.PNG)
 
 Versions of the data can be viewed in either csv or json format
 
@@ -135,10 +130,6 @@ prepared_dataset.to_csv('cema_data.csv')
 ```
 prepared_dataset.to_csv('cema_data.json')
 ```
-
-![csv json](https://user-images.githubusercontent.com/58920927/121020195-240b9180-c76e-11eb-8cdd-42fbce966ca3.PNG)
-
-![data](https://user-images.githubusercontent.com/58920927/121020279-371e6180-c76e-11eb-97ac-14b8e30a8d8f.PNG)
 
 ![cema_json](https://user-images.githubusercontent.com/58920927/121020388-561cf380-c76e-11eb-9727-e919065c292a.PNG)
 
@@ -152,7 +143,7 @@ red_clay_lower_right = (39.706995, -75.607677)
 new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
 ```
 
-![image](https://user-images.githubusercontent.com/58920927/121020752-ab590500-c76e-11eb-8836-289692a4310e.png)
+![output](https://user-images.githubusercontent.com/58920927/121788157-12c0eb80-cb99-11eb-9119-1d9ac3a53fc0.PNG)
 
 Finally, with this in place, the seperate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
@@ -163,5 +154,5 @@ prepared_dataset = seperate_by_location(new_dataset, 'prep')
 prepared_dataset
 ```
 
-![image](https://user-images.githubusercontent.com/58920927/121021087-01c64380-c76f-11eb-9cfb-b86731900a47.png)
+![output](https://user-images.githubusercontent.com/58920927/121788400-03db3880-cb9b-11eb-9026-970dcc7dee19.PNG)
 
