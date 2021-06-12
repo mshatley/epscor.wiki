@@ -39,4 +39,4 @@ my_api.addDataType('Wind Direction')
 gpd.read_file(my_api.buildUrl())
 ```
 
-![addDataType](https://user-images.githubusercontent.com/58920927/120833981-6cd60700-c530-11eb-9cf9-1499d3d1ad28.PNG)
+![output](https://user-images.githubusercontent.com/58920927/121790260-8f5cc580-cbab-11eb-95a4-9b10a24284ac.PNG)
