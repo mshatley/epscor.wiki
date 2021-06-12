@@ -20,5 +20,13 @@ The variable new_dataset will get the full query by month starting at January 1s
 
 Then call upon seperate_by_location and the dataset and a string to identify a feature
 
-![image](https://user-images.githubusercontent.com/58920927/120802891-f37aec00-c510-11eb-8252-15b44e59383c.png)
+```
+prepared_dataset = seperate_by_location(new_dataset, 'prep')
+```
+
+```
+prepared_dataset
+```
+
+![output](https://user-images.githubusercontent.com/58920927/121790324-448f7d80-cbac-11eb-9d6e-972f8f6386a1.PNG)
 
