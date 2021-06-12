@@ -21,4 +21,4 @@ red_clay_lower_right = (39.706995, -75.607677)
 new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
 ```
 
-![image](https://user-images.githubusercontent.com/58920927/120802873-ed850b00-c510-11eb-8037-692c1d4ee09f.png)
+![output](https://user-images.githubusercontent.com/58920927/121790295-ebbfe500-cbab-11eb-8748-6de9c12c54c1.PNG)
