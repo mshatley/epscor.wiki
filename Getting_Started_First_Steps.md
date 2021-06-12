@@ -10,6 +10,28 @@ assistance to researchers and helping them get connected to data.
 Goals for this documentation
 * Make it easier for user to understand how everything works.
 * Show how to put together the code to print out specific outputs.
+* Help new comers have access to the program.
+
+In command prompt, or download GitBash put the clone feature in
+make a directory by saying
+
+```
+mkdir WiCCED
+```
+
+then go into the folder by putting in
+
+```
+cd WiCCED
+```
+
+then clone the github repo which will have all the files by typing in
+
+```
+git clone https://github.com/mshatley/epscor
+```
+
+and the folder you called WiCCED will have all the files that are in this GitHub repo
 
 
 ***
