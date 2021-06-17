@@ -71,22 +71,6 @@ import pandas as pd
 
 wicced.py constructor
 
-```
-class wicced():
-    #constructor
-    def __init__(self, max = 0, data_source = 'cema', data_format = 'application/json', ): # parameterized __init__ to pass 
-        self.server_url = 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'       # useful params on creation
-        self.workspace = 'cite'
-        self.service = 'ows?service=WFS'
-        self.version = 'version=1.0.0'
-        self.request = 'request=GetFeature'
-        self.feature_name = 'typeName=' + self.workspace + ':' + data_source
-        self.format = 'outputFormat={}'.format(data_format)
-        self.query_start = 'CQL_FILTER='
-        self.maxFeatures = 'maxFeatures={}'.format(max)
-#         print(self.maxFeatures)
-```
-
 What this class wicced() does is put where it wants the
 data from and in what format.
 
