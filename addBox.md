@@ -17,10 +17,19 @@ and lower right latitude and and these coordinates in the addBox will
 map out an area.
 
 ```
+api = wicced(max=1000000, data_source='usgs')
+api.addDateRange('2011-02-01 00:00', '2011-05-01 00:00')
 red_clay_upper_left = (39.868145, -75.701470)
 red_clay_lower_right = (39.706995, -75.607677)
 
 api.addBox(red_clay_upper_left[1], red_clay_upper_left[0], red_clay_lower_right[1], red_clay_lower_right[0])
+
+url = api.buildUrl()
+df = gpd.read_file(url)
+```
+
+```
+df
 ```
 
 ![addDateRange](https://user-images.githubusercontent.com/58920927/120807913-79e5fc80-c516-11eb-8864-dd3f91f665e7.PNG)
