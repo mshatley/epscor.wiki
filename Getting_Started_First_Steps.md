@@ -110,6 +110,10 @@ formats that are accepted and can print
 
 ***
 
+addDate(self, date):
+     date : string with format %Y-%m-%d %H:%M
+     provides time for buildUrl
+
 ```
 my_api.addDate('11:30 am 2-15-2021')
 ```
@@ -134,6 +138,30 @@ Then the output will be Timestamp('1970-01-01 03:34:00')
 ![date](https://user-images.githubusercontent.com/58920927/121517822-c79eb100-c9bd-11eb-98b8-8e3846662ea2.PNG)
 
 ***
+
+Next up is addDateRange
+
+addDateRange
+    params:
+    start - a string that can take arbitrary format
+    end - a string that can take arbitrary format
+    Date range : find the dates in any range
+    Function only takes 2 params.
+```
+api = wicced(max=1000000, data_source='ncep')
+api.addDateRange('2011-02-01 00:00', '2011-04-01 00:00')
+
+url = api.buildUrl()
+df = gpd.read_file(url)
+```
+
+```
+df
+```
+
+![output](https://user-images.githubusercontent.com/58920927/121790274-c4691800-cbab-11eb-94c6-59674f1f436a.PNG)
+
+
 Next up is the server_url. If the user wants to get a url that is linked to the code/data, input into a new code block
 
 ```
@@ -181,6 +209,11 @@ will put that many onto the data frame whether it is 5 or 10 or 100.
 
 addDataType can be used to view information on a particular data type
 
+addDataType
+   set the data type for retrieval
+      params:
+         type - a string containing the data type to be retrieve
+
 ![output](https://user-images.githubusercontent.com/58920927/121788140-ddb49900-cb98-11eb-9cf9-8f709838e235.PNG)
 
 Versions of the data can be viewed in either csv or json format
@@ -197,6 +230,12 @@ prepared_dataset.to_csv('cema_data.json')
 ![cemacsv](https://user-images.githubusercontent.com/58920927/121020449-5f0dc500-c76e-11eb-8a5c-af4ce5854003.PNG)
 
 Someone can also view the data of a data source on a certain month by using the get_full_query_by_month
+
+get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
+data_source : one of <cema, usgs or ncep>
+       start, end  : pandas Timestamp objects
+       ul, lr      : tuples of gps coordinates
+       feature     : any sing data type present in <data_source>, or false to get all data types
 ```
 red_clay_upper_left = (39.868145, -75.701470)
 red_clay_lower_right = (39.706995, -75.607677)
@@ -208,6 +247,11 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 
 Finally, with this in place, the seperate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
+
+seperate_by_location
+       dataset    : output of get_full_query_by_month for a single feature
+       prefix     : string to idenify the feature
+
 ```
 prepared_dataset = seperate_by_location(new_dataset, 'prep')
 ```
