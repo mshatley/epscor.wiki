@@ -9,7 +9,9 @@ coastal environment.
 This documentation is technical 
 assistance to researchers and helping them get connected to data.
 
-Where to go for questions look at the other pages of the wiki on
+Where to go for questions:
+
+look at the other pages of the wiki on
 the github which goes in depth with each individual feature
 or send to the GitHub contributor/owner mshatley@udel.edu
 
