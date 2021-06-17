@@ -4,8 +4,16 @@ Project WiCCED is a large NSF funded project that deals
 with assessing threats and developing solutions to
 mitigate human, agricultural, and natural pressures 
 threatening water security in Delaware's  changing 
-coastal environment. This documentation sis technical 
+coastal environment. 
+
+This documentation is technical 
 assistance to researchers and helping them get connected to data.
+
+Where to go for questions is the emails of the contributors of the
+project or the people involved in it.
+
+How to connect is to ensure the wicced.py constructor is in place
+and can connect to a data source.
 
 Goals for this documentation
 * Make it easier for user to understand how everything works.
@@ -59,6 +67,29 @@ import urllib
 import datetime as dt
 import pandas as pd
 ```
+
+wicced.py constructor
+
+```
+class wicced():
+    #constructor
+    def __init__(self, max = 0, data_source = 'cema', data_format = 'application/json', ): # parameterized __init__ to pass 
+        self.server_url = 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'       # useful params on creation
+        self.workspace = 'cite'
+        self.service = 'ows?service=WFS'
+        self.version = 'version=1.0.0'
+        self.request = 'request=GetFeature'
+        self.feature_name = 'typeName=' + self.workspace + ':' + data_source
+        self.format = 'outputFormat={}'.format(data_format)
+        self.query_start = 'CQL_FILTER='
+        self.maxFeatures = 'maxFeatures={}'.format(max)
+#         print(self.maxFeatures)
+```
+
+What this class wicced() does is put where it wants the
+data from and in what format.
+
+
 
 
 These different imports are needed for the code to run properly
