@@ -9,8 +9,9 @@ coastal environment.
 This documentation is technical 
 assistance to researchers and helping them get connected to data.
 
-Where to go for questions is the emails of the contributors of the
-project or the people involved in it.
+Where to go for questions look at the other pages of the wiki on
+the github which goes in depth with each individual feature
+or send to the GitHub contributor/owner mshatley@udel.edu
 
 How to connect is to ensure the wicced.py constructor is in place
 and can connect to a data source.
