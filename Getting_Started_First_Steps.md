@@ -27,14 +27,15 @@ In command prompt, or download GitBash put the clone feature in
 make a directory by saying
 
 ```
-mkdir WiCCED
+mkdir WiccedTest
 ```
 
 then go into the folder by putting in
 
 ```
-cd WiCCED
+cd WiccedTest
 ```
+![gitcommands](https://user-images.githubusercontent.com/58920927/122798770-f4d94200-d28e-11eb-86db-f8584860169f.PNG)
 
 then clone the github repo which will have all the files by typing in
 
@@ -42,10 +43,26 @@ then clone the github repo which will have all the files by typing in
 git clone https://github.com/mshatley/epscor
 ```
 
-and the folder you called WiCCED will have all the files that are in this GitHub repo
+and the folder you called WiccedTest will have all the files that are in this GitHub repo
+
+![proof](https://user-images.githubusercontent.com/58920927/122798715-e559f900-d28e-11eb-906e-13f44cb9f16e.PNG)
+
 
 
 ***
+Once the files have been cloned from the repo and the folder has been made
+Use something to run your code like Google Collab, Jupyter Notebook, Jupyter lab, etc....
+This page uses Anaconda Navigator which uses Jupyter Notebook, Jupyter Lab
+![anacond_navigator](https://user-images.githubusercontent.com/58920927/122799531-d7f13e80-d28f-11eb-919c-cfcb6ef0029a.PNG)
+
+To use the code from the files cloned from the github there will be packages
+that will need to be installed and having the right environments in place
+will solve that issue. Go to Environments and then Search and then write in
+"pandas" and geopandas and pandas will show. Install both to have the environments
+in place and will be able to use when it is time to run the code.
+
+![Environments](https://user-images.githubusercontent.com/58920927/122799614-f0f9ef80-d28f-11eb-853d-712540f041e5.PNG)
+
 
 Be sure that right packages are installed (pandas and geopandas)
 
@@ -61,25 +78,23 @@ To install pandas the user must run
 !pip install pandas
 ```
 
-Once the packages are installed, run in a new cell block
+![pip install](https://user-images.githubusercontent.com/58920927/122799637-f9eac100-d28f-11eb-9b26-f2666bfb766d.PNG)
 
-```
-import time
-import geopandas as gpd
-import urllib
-import datetime as dt
-import pandas as pd
-```
+The machine used to run these commands already had them installed
+Someone without the packages installed will get a note that it has
+been installed.
 
-wicced.py constructor
+Once the packages are installed, The user can see the wicced.py
+constructor and functions in the first cell block. They can run
+this cell block
 
 What this class wicced() does is put where it wants the
 data from and in what format.
 
+After the wicced.py code is run, something should be put in place
+to test and hold everything to be used later and an example of
+this would be the my_api code block written here.
 
-
-
-These different imports are needed for the code to run properly
 
 ```
 my_api = wicced(data_source = 'cema', max = 100)
