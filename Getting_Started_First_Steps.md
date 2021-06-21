@@ -11,7 +11,7 @@ assistance to researchers and helping them get connected to data.
 
 Where to go for questions:
    * Other pages of the wiki
-   * Send to the GitHub contributor/owner mshatley......
+   * Send to the GitHub contributor/owner mshatley@udel.edu
 
 Goals for this documentation
 * Make it easier for user to understand how everything works.
