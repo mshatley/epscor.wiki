@@ -49,6 +49,7 @@ and the folder you called WiccedTest will have all the files that are in this Gi
 Once the files have been cloned from the repo and the folder has been made
 Use something to run your code like Google Collab, Jupyter Notebook, Jupyter lab, etc....
 This page uses Anaconda Navigator which uses Jupyter Notebook, Jupyter Lab
+
 ![anacond_navigator](https://user-images.githubusercontent.com/58920927/122799531-d7f13e80-d28f-11eb-919c-cfcb6ef0029a.PNG)
 
 To use the code from the files cloned from the github there will be packages
@@ -59,10 +60,11 @@ in place and will be able to use when it is time to run the code.
 
 ![Environments](https://user-images.githubusercontent.com/58920927/122799614-f0f9ef80-d28f-11eb-853d-712540f041e5.PNG)
 
+Upload the wicced.py file onto Jupyter Notebook, Lab, etc...
 
 Be sure that right packages are installed (pandas and geopandas)
 
-To install geopandas the user must run
+To install geopandas, run under the first block
 
 ```
 !pip install geopandas
@@ -80,12 +82,15 @@ The machine used to run these commands already had them installed
 Someone without the packages installed will get a note that it has
 been installed.
 
-Once the packages are installed, The user can see the wicced.py
-constructor and functions in the first cell block. They can run
-this cell block
+Once the packages are installed, The user can use the wicced.py
+constructor and functions in the first cell block of the wicced.py file.
+the cell block can be run.
+
+There is a wicced class along with imports at the top of the page.
 
 What this class wicced() does is put where it wants the
-data from and in what format.
+data from and in what format. The imports ensures that
+the program can use certain features.
 
 After the wicced.py code is run, something should be put in place
 to test and hold everything to be used later and an example of
@@ -239,10 +244,11 @@ prepared_dataset.to_csv('cema_data.json')
 There are ways to view the data of a data source on a certain month by using the get_full_query_by_month
 
 * get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
-       * data_source : one of <cema, usgs or ncep>
-       * start, end  : pandas Timestamp objects
-       * ul, lr      : tuples of gps coordinates
-       * feature     : any sing data type present in <data_source>, or false to get all data types
+    * params:
+    * data_source : one of <cema, usgs or ncep>
+    * start, end  : pandas Timestamp objects
+    * ul, lr      : tuples of gps coordinates
+    * feature     : any sing data type present in <data_source>, or false to get all data types
 ```
 red_clay_upper_left = (39.868145, -75.701470)
 red_clay_lower_right = (39.706995, -75.607677)
