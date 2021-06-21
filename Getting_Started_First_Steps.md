@@ -10,16 +10,12 @@ This documentation is technical
 assistance to researchers and helping them get connected to data.
 
 Where to go for questions:
-
-look at the other pages of the wiki on
-the github which goes in depth with each individual feature
-or send to the GitHub contributor/owner mshatley@udel.edu
-
-How to connect is to ensure the wicced.py constructor is in place
-and can connect to a data source.
+   * Other pages of the wiki
+   * Send to the GitHub contributor/owner mshatley......
 
 Goals for this documentation
 * Make it easier for user to understand how everything works.
+* Be able to make folders and clone repositories on GitHub
 * Show how to put together the code to print out specific outputs.
 * Help new comers have access to the program.
 
@@ -101,19 +97,23 @@ my_api = wicced(data_source = 'cema', max = 100)
 ```
 
 Sets a variable which is my_api equal to the name of the class/constructor
-which is wicced and grab the datasource
-Max is how much data you want in a data frame/table of data.
-
-***
-Next up is trying to add a date/pull up a particular date. These different date formats are
-formats that are accepted and can print
-
+and sets a variable to find the data source and how much data should be in
+a data frame/table of data.
 
 ***
 
-addDate(self, date):
-     date : string with format %Y-%m-%d %H:%M
-     provides time for buildUrl
+Trying to pull up/add a date in an arbitrary format can be done as
+well because of the addDate function
+
+
+***
+
+* addDate(self, date):
+     * params:
+     * date : string with format %Y-%m-%d %H:%M
+     * provides time for buildUrl
+
+The addDate function can be used in different ways
 
 ```
 my_api.addDate('11:30 am 2-15-2021')
@@ -128,26 +128,31 @@ The output will come out as Timestamp('2021-02-15 11:30:00')
 
 
 
-If you decide instead of that date, you wanted to add
+If instead of that date, another date written in a different
+format can be done as well.
 
 ```
 my_api.addDate('1970 January 1, 3:34 am ')
 ```
 
-Then the output will be Timestamp('1970-01-01 03:34:00')
+The output will be Timestamp('1970-01-01 03:34:00')
 
 ![date](https://user-images.githubusercontent.com/58920927/121517822-c79eb100-c9bd-11eb-98b8-8e3846662ea2.PNG)
 
 ***
 
-Next up is addDateRange
+addDateRange is another function in the wicced.py that can be used.
 
-addDateRange
-    params:
-    start - a string that can take arbitrary format
-    end - a string that can take arbitrary format
-    Date range : find the dates in any range
-    Function only takes 2 params.
+* addDateRange
+   * params:
+   * start - a string that can take arbitrary format
+   * end - a string that can take arbitrary format
+   * Date range : find the dates in any range
+   * Function only takes 2 params.
+
+The addDateRange can be used to find the data in a data source in
+a selected time range and be visualized in a data table.
+
 ```
 api = wicced(max=1000000, data_source='ncep')
 api.addDateRange('2011-02-01 00:00', '2011-04-01 00:00')
@@ -163,12 +168,12 @@ df
 ![output](https://user-images.githubusercontent.com/58920927/121790274-c4691800-cbab-11eb-94c6-59674f1f436a.PNG)
 
 
-Next up is the server_url. If the user wants to get a url that is linked to the code/data, input into a new code block
+server_url can paste a link that can be used to view the data
 
 ```
 my_api.server_url
 ```
-The output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'
+Output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'
 
 ![apiServerUrl](https://user-images.githubusercontent.com/58920927/120897956-c6a10480-c5f6-11eb-893a-63a81540689b.PNG)
 
@@ -184,7 +189,7 @@ The output will come out as 'typeName=cite:cema'
 ![apiFeatureName](https://user-images.githubusercontent.com/58920927/120897968-d6204d80-c5f6-11eb-837d-d067359f4ba7.PNG)
 
 
-You could also build a URL that will lead you into a block of data on a different tab when you enter
+There is an option to build a URL that will can be used to view the data in another tab
 
 ```
 my_api.buildUrl()
@@ -197,7 +202,8 @@ The output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver//cit
 
 ***
 
-Finally, to pull out the data from the URL onto an output, add on a new code block
+To pull out the data from the URL onto an output, the geopandas read file
+ability is useful.
 
 ```
 my_api = wicced(data_source = 'cema', max = 10)
@@ -210,10 +216,10 @@ will put that many onto the data frame whether it is 5 or 10 or 100.
 
 addDataType can be used to view information on a particular data type
 
-addDataType
-   set the data type for retrieval
-      params:
-         type - a string containing the data type to be retrieve
+* addDataType
+   * set the data type for retrieval
+   * params:
+   * type - a string containing the data type to be retrieve
 
 ![output](https://user-images.githubusercontent.com/58920927/121788140-ddb49900-cb98-11eb-9cf9-8f709838e235.PNG)
 
@@ -230,13 +236,13 @@ prepared_dataset.to_csv('cema_data.json')
 
 ![cemacsv](https://user-images.githubusercontent.com/58920927/121020449-5f0dc500-c76e-11eb-8a5c-af4ce5854003.PNG)
 
-Someone can also view the data of a data source on a certain month by using the get_full_query_by_month
+There are ways to view the data of a data source on a certain month by using the get_full_query_by_month
 
-get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
-data_source : one of <cema, usgs or ncep>
-       start, end  : pandas Timestamp objects
-       ul, lr      : tuples of gps coordinates
-       feature     : any sing data type present in <data_source>, or false to get all data types
+* get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
+       * data_source : one of <cema, usgs or ncep>
+       * start, end  : pandas Timestamp objects
+       * ul, lr      : tuples of gps coordinates
+       * feature     : any sing data type present in <data_source>, or false to get all data types
 ```
 red_clay_upper_left = (39.868145, -75.701470)
 red_clay_lower_right = (39.706995, -75.607677)
@@ -246,12 +252,13 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 
 ![output](https://user-images.githubusercontent.com/58920927/121788157-12c0eb80-cb99-11eb-9119-1d9ac3a53fc0.PNG)
 
-Finally, with this in place, the seperate_by_location can be used to get an even more prepared_dataset
+The seperate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
 
-seperate_by_location
-       dataset    : output of get_full_query_by_month for a single feature
-       prefix     : string to idenify the feature
+* seperate_by_location
+   * params: 
+   * dataset    : output of get_full_query_by_month for a single feature
+   * prefix     : string to idenify the feature
 
 ```
 prepared_dataset = seperate_by_location(new_dataset, 'prep')
