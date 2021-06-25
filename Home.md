@@ -1,4 +1,4 @@
-Welcome to the EPSCoR geoServer API Wiki! (under construction)
+Welcome to the EPSCoR geoServer API Wiki!
 
 Goals for this documentations
 * Provide easy template code for EPSCoR contributors
