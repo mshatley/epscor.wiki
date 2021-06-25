@@ -8,7 +8,7 @@ Goals for this documentations
 2. [addDate](https://github.com/mshatley/epscor/wiki/addDate)
 3. [addDataType](https://github.com/mshatley/epscor/wiki/addDataType)
 4. [get_full_query_by_month](https://github.com/mshatley/epscor/wiki/get_full_query_by_month)
-5. [Bounding Box](https://github.com/mshatley/epscor/wiki/Bounding-Box)
+5. [addBox](https://github.com/mshatley/epscor/wiki/addBox)
 6. [addDateRange](https://github.com/mshatley/epscor/wiki/addDateRange)
 7. [changeFormat](https://github.com/mshatley/epscor/wiki/changeFormat)
 8. [buildURL](https://github.com/mshatley/epscor/wiki/buildURL)
