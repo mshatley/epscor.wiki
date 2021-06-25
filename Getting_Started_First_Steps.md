@@ -64,6 +64,9 @@ Upload the wicced.py file onto Jupyter Notebook, Lab, etc...
 
 Be sure that right packages are installed (pandas and geopandas)
 
+***
+
+
 To install geopandas, run under the first block
 
 ```
@@ -96,6 +99,7 @@ After the wicced.py code is run, something should be put in place
 to test and hold everything to be used later and an example of
 this would be the my_api code block written here.
 
+***
 
 ```
 my_api = wicced(data_source = 'cema', max = 100)
@@ -136,6 +140,9 @@ The output will come out as Timestamp('2021-02-15 11:30:00')
 If instead of that date, another date written in a different
 format can be done as well.
 
+***
+
+
 ```
 my_api.addDate('1970 January 1, 3:34 am ')
 ```
@@ -172,6 +179,8 @@ df
 
 ![output](https://user-images.githubusercontent.com/58920927/121790274-c4691800-cbab-11eb-94c6-59674f1f436a.PNG)
 
+***
+
 
 server_url can paste a link that can be used to view the data
 
@@ -182,6 +191,7 @@ Output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'
 
 ![apiServerUrl](https://user-images.githubusercontent.com/58920927/120897956-c6a10480-c5f6-11eb-893a-63a81540689b.PNG)
 
+***
 
 There is also options to print out the feature name put into the original wicced class code block with 
 
@@ -193,6 +203,7 @@ The output will come out as 'typeName=cite:cema'
 
 ![apiFeatureName](https://user-images.githubusercontent.com/58920927/120897968-d6204d80-c5f6-11eb-837d-d067359f4ba7.PNG)
 
+***
 
 There is an option to build a URL that will can be used to view the data in another tab
 
@@ -228,6 +239,8 @@ addDataType can be used to view information on a particular data type
 
 ![output](https://user-images.githubusercontent.com/58920927/121788140-ddb49900-cb98-11eb-9cf9-8f709838e235.PNG)
 
+***
+
 Versions of the data can be viewed in either csv or json format
 
 ```
@@ -240,6 +253,8 @@ prepared_dataset.to_csv('cema_data.json')
 ![cema_json](https://user-images.githubusercontent.com/58920927/121020388-561cf380-c76e-11eb-9727-e919065c292a.PNG)
 
 ![cemacsv](https://user-images.githubusercontent.com/58920927/121020449-5f0dc500-c76e-11eb-8a5c-af4ce5854003.PNG)
+
+***
 
 There are ways to view the data of a data source on a certain month by using the get_full_query_by_month
 
@@ -257,6 +272,8 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 ```
 
 ![output](https://user-images.githubusercontent.com/58920927/121788157-12c0eb80-cb99-11eb-9119-1d9ac3a53fc0.PNG)
+
+***
 
 The seperate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
