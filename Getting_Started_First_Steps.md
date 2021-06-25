@@ -109,13 +109,9 @@ Sets a variable which is my_api equal to the name of the class/constructor
 and sets a variable to find the data source and how much data should be in
 a data frame/table of data.
 
-***
-
 Trying to pull up/add a date in an arbitrary format can be done as
 well because of the addDate function
 
-
-***
 
 * addDate(self, date):
      * params:
@@ -139,8 +135,6 @@ The output will come out as Timestamp('2021-02-15 11:30:00')
 
 If instead of that date, another date written in a different
 format can be done as well.
-
-***
 
 
 ```
