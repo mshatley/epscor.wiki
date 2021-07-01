@@ -19,6 +19,8 @@ Goals for this documentation
 * Show how to put together the code to print out specific outputs.
 * Help new comers have access to the program.
 
+# Getting Started
+
 In command prompt, or download GitBash put the clone feature in
 make a directory by saying
 
@@ -66,6 +68,7 @@ Be sure that right packages are installed (pandas and geopandas)
 
 ***
 
+# Installations
 
 To install geopandas, run under the first block
 
@@ -89,6 +92,8 @@ Once the packages are installed, The user can use the wicced.py
 constructor and functions in the first cell block of the wicced.py file.
 the cell block can be run.
 
+# Class/Constructor
+
 There is a wicced class along with imports at the top of the page.
 
 What this class wicced() does is put where it wants the
@@ -109,8 +114,10 @@ Sets a variable which is my_api equal to the name of the class/constructor
 and sets a variable to find the data source and how much data should be in
 a data frame/table of data.
 
-Trying to pull up/add a date in an arbitrary format can be done as
-well because of the addDate function
+#addDate
+
+Trying to pull up/add a date in an arbitrary format can be done
+because of the addDate function
 
 
 * addDate(self, date):
@@ -146,6 +153,7 @@ The output will be Timestamp('1970-01-01 03:34:00')
 ![date](https://user-images.githubusercontent.com/58920927/121517822-c79eb100-c9bd-11eb-98b8-8e3846662ea2.PNG)
 
 ***
+# addDateRange
 
 addDateRange is another function in the wicced.py that can be used.
 
@@ -158,6 +166,8 @@ addDateRange is another function in the wicced.py that can be used.
 
 The addDateRange can be used to find the data in a data source in
 a selected time range and be visualized in a data table.
+
+#addDateRange
 
 ```
 api = wicced(max=1000000, data_source='ncep')
@@ -174,7 +184,7 @@ df
 ![output](https://user-images.githubusercontent.com/58920927/121790274-c4691800-cbab-11eb-94c6-59674f1f436a.PNG)
 
 ***
-
+# server_url
 
 server_url can paste a link that can be used to view the data
 
@@ -189,6 +199,8 @@ Output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver/'
 
 There is also options to print out the feature name put into the original wicced class code block with 
 
+# feature_name
+
 ```
 my_api.feature_name
 ```
@@ -200,6 +212,8 @@ The output will come out as 'typeName=cite:cema'
 ***
 
 There is an option to build a URL that will can be used to view the data in another tab
+
+# buildUrl
 
 ```
 my_api.buildUrl()
@@ -214,6 +228,8 @@ The output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver//cit
 
 To pull out the data from the URL onto an output, the geopandas read file
 ability is useful.
+
+# addDataType
 
 ```
 my_api = wicced(data_source = 'cema', max = 10)
@@ -235,6 +251,7 @@ addDataType can be used to view information on a particular data type
 
 ***
 
+
 Versions of the data can be viewed in either csv or json format
 
 ```
@@ -252,6 +269,8 @@ prepared_dataset.to_csv('cema_data.json')
 
 There are ways to view the data of a data source on a certain month by using the get_full_query_by_month
 
+# get_full_query_by_month
+
 * get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
     * params:
     * data_source : one of <cema, usgs or ncep>
@@ -268,6 +287,7 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 ![output](https://user-images.githubusercontent.com/58920927/121788157-12c0eb80-cb99-11eb-9119-1d9ac3a53fc0.PNG)
 
 ***
+# Separate_by_location
 
 The separate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
