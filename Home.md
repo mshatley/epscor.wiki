@@ -12,6 +12,6 @@ Goals for this documentations
 6. [addDateRange](https://github.com/mshatley/epscor/wiki/addDateRange)
 7. [changeFormat](https://github.com/mshatley/epscor/wiki/changeFormat)
 8. [buildURL](https://github.com/mshatley/epscor/wiki/buildURL)
-9. [seperate_by_location](https://github.com/mshatley/epscor/wiki/seperate_by_location)
+9. [separate_by_location](https://github.com/mshatley/epscor/wiki/separate_by_location)
 
 
