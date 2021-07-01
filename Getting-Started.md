@@ -269,16 +269,16 @@ new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Tim
 
 ***
 
-The seperate_by_location can be used to get an even more prepared_dataset
+The separate_by_location can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
 
-* seperate_by_location
+* separate_by_location
    * params: 
    * dataset    : output of get_full_query_by_month for a single feature
    * prefix     : string to idenify the feature
 
 ```
-prepared_dataset = seperate_by_location(new_dataset, 'prep')
+prepared_dataset = separate_by_location(new_dataset, 'prep')
 ```
 ```
 prepared_dataset
