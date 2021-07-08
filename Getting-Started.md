@@ -1,4 +1,5 @@
 # Intro
+
 We have created a wiki to help support researchers accessing the system.  
 
 Within the wiki you will find the following pages:
@@ -29,19 +30,6 @@ This code was developed for researchers working with Project WiCCED Data Core.
 
 For questions, please contact tina.callahan@udel.edu
 ***
-
-Project WiCCED is a large NSF funded project that deals
-with assessing threats and developing solutions to
-mitigate human, agricultural, and natural pressures 
-threatening water security in Delaware's  changing 
-coastal environment. 
-
-This documentation is technical 
-assistance to researchers and helping them get connected to data.
-
-Where to go for questions:
-   * Other pages of the wiki
-   * Send to the GitHub contributor/owner mshatley@udel.edu
 
 Goals for this documentation
 * Make it easier for user to understand how everything works.
