@@ -1,4 +1,34 @@
-### Welcome to the getting started section of the EPSCoR geoServer wiki
+# Intro
+We have created a wiki to help support researchers accessing the system.  
+
+Within the wiki you will find the following pages:
+
+1. Getting Started (First Steps) - This will help you get all configurations set and ready to access the data.
+
+2. Methods:
+   * addDate - to help format requested dates into the proper format
+   * addDataType - to get specific type of data out of a list
+   * Get_full_query_by_month - used to specify data grabs by month
+   * addBox- specify a bounding box to return data only falling inside the box
+   * addDateRange - specify a date range and return data inside that date range
+   * changeFormat - specify data format for the data returned
+   * buildURL- creates the fully parameterized url for call to geoserver
+   * Seperate_by_location- returns data by location (and time)
+
+3. Features/Information in Documentation:
+   * Instantiate wicced.py
+   * Define URL for data access
+   * List features or data available
+   * Specify data type of interest
+   * Specify a date or date range
+   * Define a bounding box
+   * Export to CSV or JSON file types
+
+Project Contributors
+This code was developed for researchers working with Project WiCCED Data Core.
+
+For questions, please contact tina.callahan@udel.edu
+***
 
 Project WiCCED is a large NSF funded project that deals
 with assessing threats and developing solutions to
