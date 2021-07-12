@@ -1,4 +1,4 @@
-### Welcome to the EPSCoR geoServer get_full_query_by_month section of the wiki
+### Welcome to the EPSCoR geoServer GetFullQueryByMonth section of the wiki
 
 Goals for this documentation
 * Requests data from the stated data source each month in the interval of time
