@@ -1,5 +1,16 @@
 # Intro
 
+# List of Contents 
+
+* <a href= '#addDate'>addDate</a>
+* <a href= '#addDataType '>addDataType </a>
+* <a href= '#addDateRange '>addDateRange </a>
+* <a href= '#buildURL'>buildURL</a>
+* <a href= '#GetFullQueryByMonth'>GetFullQueryByMonth</a>
+* <a href= '#SeperateByLocation'>SeperateByLocation</a>
+
+# <div id="Why">Why</div>
+
 We have created a wiki to help support researchers accessing the system.  
 
 Within the wiki you will find the following pages:
@@ -9,12 +20,12 @@ Within the wiki you will find the following pages:
 2. Methods:
    * addDate - to help format requested dates into the proper format
    * addDataType - to get specific type of data out of a list
-   * Get_full_query_by_month - used to specify data grabs by month
+   * GetFullQueryByMonth - used to specify data grabs by month
    * addBox- specify a bounding box to return data only falling inside the box
    * addDateRange - specify a date range and return data inside that date range
    * changeFormat - specify data format for the data returned
    * buildURL- creates the fully parameterized url for call to geoserver
-   * Seperate_by_location- returns data by location (and time)
+   * SeperateByLocation- returns data by location (and time)
 
 3. Features/Information in Documentation:
    * Instantiate wicced.py
@@ -132,7 +143,7 @@ Sets a variable which is my_api equal to the name of the class/constructor
 and sets a variable to find the data source and how much data should be in
 a data frame/table of data.
 
-#addDate
+# <div id="addDate">ddDate</div>
 
 Trying to pull up/add a date in an arbitrary format can be done
 because of the addDate function
@@ -171,7 +182,7 @@ The output will be Timestamp('1970-01-01 03:34:00')
 ![date](https://user-images.githubusercontent.com/58920927/121517822-c79eb100-c9bd-11eb-98b8-8e3846662ea2.PNG)
 
 ***
-# addDateRange
+# # <div id="addDateRange">addDateRange</div>
 
 addDateRange is another function in the wicced.py that can be used.
 
@@ -231,7 +242,7 @@ The output will come out as 'typeName=cite:cema'
 
 There is an option to build a URL that will can be used to view the data in another tab
 
-# buildUrl
+# <div id="buildUrl">buildUrl</div>
 
 ```
 my_api.buildUrl()
@@ -247,7 +258,8 @@ The output will be 'https://udel-geoserver.nautilus.optiputer.net/geoserver//cit
 To pull out the data from the URL onto an output, the geopandas read file
 ability is useful.
 
-# addDataType
+# <div id="addDataType">addDataType</div>
+
 
 ```
 my_api = wicced(data_source = 'cema', max = 10)
@@ -287,9 +299,10 @@ prepared_dataset.to_csv('cema_data.json')
 
 There are ways to view the data of a data source on a certain month by using the get_full_query_by_month
 
-# get_full_query_by_month
+# <div id="GetFullQueryByMonth">GetFullQueryByMonth</div>
 
-* get_full_query_by_month(data_source, start, end, ul, lr, feature=False)
+
+* GetFullQueryByMonth(data_source, start, end, ul, lr, feature=False)
     * params:
     * data_source : one of <cema, usgs or ncep>
     * start, end  : pandas Timestamp objects
@@ -299,24 +312,25 @@ There are ways to view the data of a data source on a certain month by using the
 red_clay_upper_left = (39.868145, -75.701470)
 red_clay_lower_right = (39.706995, -75.607677)
 
-new_dataset = get_full_query_by_month('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
+new_dataset = GetFullQueryByMonth('cema', pd.Timestamp('01-01-2011'), pd.Timestamp('12-31-2011'), red_clay_upper_left, red_clay_lower_right, feature=False)
 ```
 
 ![output](https://user-images.githubusercontent.com/58920927/121788157-12c0eb80-cb99-11eb-9119-1d9ac3a53fc0.PNG)
 
 ***
-# Separate_by_location
+# SeparateByLocation
 
-The separate_by_location can be used to get an even more prepared_dataset
+The SeparateByLocation can be used to get an even more prepared_dataset
 which can be used for machine learning later on.
 
-* separate_by_location
+* # <div id="SeperateByLocation">SeperateByLocation</div>
+
    * params: 
    * dataset    : output of get_full_query_by_month for a single feature
    * prefix     : string to idenify the feature
 
 ```
-prepared_dataset = separate_by_location(new_dataset, 'prep')
+prepared_dataset = SeparateByLocation(new_dataset, 'prep')
 ```
 ```
 prepared_dataset
