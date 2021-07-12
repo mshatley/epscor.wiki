@@ -26,11 +26,11 @@ having no programming/CS background
 1. [Getting Started](https://github.com/mshatley/epscor/wiki/Getting-Started)
 2. [addDate](https://github.com/mshatley/epscor/wiki/addDate)
 3. [addDataType](https://github.com/mshatley/epscor/wiki/addDataType)
-4. [get_full_query_by_month](https://github.com/mshatley/epscor/wiki/get_full_query_by_month)
+4. [GetFullQueryByMonth](https://github.com/mshatley/epscor/wiki/GetFullQueryByMonth)
 5. [addBox](https://github.com/mshatley/epscor/wiki/addBox)
 6. [addDateRange](https://github.com/mshatley/epscor/wiki/addDateRange)
 7. [changeFormat](https://github.com/mshatley/epscor/wiki/changeFormat)
 8. [buildURL](https://github.com/mshatley/epscor/wiki/buildURL)
-9. [separate_by_location](https://github.com/mshatley/epscor/wiki/separate_by_location)
+9. [SeparateByLocation](https://github.com/mshatley/epscor/wiki/SeparateByLocation)
 
 
