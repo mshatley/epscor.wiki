@@ -1,5 +1,3 @@
-# Intro
-
 # List of Contents 
 
 * <a href= '#addDate'>addDate</a>
